@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HabitNote" parent="android:Theme.Material.Light.NoActionBar"/>
+    <style name="Theme.HabitNote.Splash" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- fallback for older Android versions -->
+        <item name="android:windowBackground">@drawable/splashscreen</item> <!-- static PNG -->
+    </style>
+
+
+
+</resources>
